@@ -3,9 +3,9 @@ import {Link} from 'react-router-dom';
 import {ShieldCheck,Trees,Route,Leaf,Users,ArrowLeftRight,MapPin,X} from 'lucide-react';
 import {NAME,ADDRESS,PRICE,PLOTS} from './data';
 const about=[['Premium Gated Community','entrance'],['Green & Peaceful Surroundings','deer'],['Modern Infrastructure','road']];
-const features=[[ShieldCheck,'Gated Community'],[Trees,'Park and Playground'],[Route,'Wide Internal Roads'],[Leaf,'Green Surroundings'],[Users,'Community Facilities'],[ArrowLeftRight,'Two-Way Access']] as const;
-const places=[['Warangal Highway','About 500 m'],['Uppal Metro','About 5 km'],['Ghatkesar Exit 9','Nearby'],['Nandanavanam Deer Park','Next door'],['International schools and colleges','Nearby'],['Community entrances','Two']];
-const gallery=[['Gated community entrance','entrance'],['Internal roads','road'],['Landscaped gardens','garden'],['Green surroundings','deer'],['Park and playground',''],['Community infrastructure','']];
+const features=[[ShieldCheck,'Gated Community'],[Trees,'Society and Playground'],[Route,'Wide Internal Roads'],[Leaf,'Green Surroundings'],[Users,'Community Facilities'],[ArrowLeftRight,'Two-Way Access']] as const;
+const places=[['Warangal Highway','About 500 m'],['Uppal Metro','About 5 km'],['Ghatkesar Exit 9','Nearby'],['Nandanavanam Deer Society','Next door'],['International schools and colleges','Nearby'],['Community entrances','Two']];
+const gallery=[['Gated community entrance','entrance'],['Internal roads','road'],['Landscaped gardens','garden'],['Green surroundings','deer'],['Society and playground',''],['Community infrastructure','']];
 export default function Home(){
 const [pic,setPic]=useState<string[]|null>(null);const dlg=useRef<HTMLDialogElement>(null);
 useEffect(()=>{document.title=`${NAME} | Gated Community Plots in Korremula`},[]);
