@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.tsx'],theme:{extend:{colors:{forest:'#063D25',leaf:'#276B42',gold:'#E9B52D',cream:'#FAF8EF',ink:'#1F2A24'},fontFamily:{serif:['Marcellus','Georgia','serif'],sans:['Mulish','system-ui','sans-serif']}}}}
